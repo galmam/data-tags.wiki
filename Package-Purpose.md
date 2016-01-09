@@ -1,0 +1,1 @@
+**The DataTags Package Purpose is to provide the DataTags language with an [IDE](/https://en.wikipedia.org/wiki/Integrated_development_environment) like visual studio for C# language, based on Atom Editor.**
